@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import SEOHead from "../../components/SEOHead";
+import SEOHead from "@/components/SEOHead";
 
 export const metadata = {
 title: "Places to Visit in Vaishali — Complete List & Details",

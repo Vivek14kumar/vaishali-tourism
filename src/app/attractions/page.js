@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { attractions } from "../data/attractions"; // ✅ use this, remove local const
-import SEOHead from "../../components/SEOHead";
+import SEOHead from "@/components/SEOHead";
 
 import {  Lato, Allerta } from "next/font/google";
 

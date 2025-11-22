@@ -7,7 +7,7 @@ import { Landmark, Camera, Sun } from "lucide-react";
 import HeroSectionCard from "@/components/heroSectionCard";
 import Link from "next/link";
 import Image from "next/image";
-import SEOHead from "../components/SEOHead";
+import SEOHead from "@/components/SHOHead";
 
 export const metadata = {
 title: "Vaishali Tourism — Home | Travel Guide & Historical Places",
