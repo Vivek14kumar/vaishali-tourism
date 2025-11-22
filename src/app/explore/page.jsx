@@ -1,6 +1,11 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import SEOHead from "../../components/SEOHead";
 
+export const metadata = {
+title: "Places to Visit in Vaishali — Complete List & Details",
+description: "Complete list of places to visit in Vaishali with travel details, nearby facilities, and tips for visitors.",
+};
 // Place this file in your Next.js app (e.g. app/explore/page.jsx) or pages folder
 // Requires Tailwind CSS configured in the project. Replace image src with your images in /public.
 
@@ -31,6 +36,8 @@ export default function ExploreMore() {
   ]
 
   return (
+    <>
+    <SEOHead title={metadata.title} description={metadata.description} />
     <main className="min-h-screen bg-white text-gray-900">
       {/* HERO */}
       <section className="relative h-[60vh] md:h-[70vh] w-full">
@@ -190,5 +197,6 @@ export default function ExploreMore() {
         </div>
       </footer>
     </main>
+    </>
   )
 }

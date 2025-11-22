@@ -7,6 +7,12 @@ import { Landmark, Camera, Sun } from "lucide-react";
 import HeroSectionCard from "@/components/heroSectionCard";
 import Link from "next/link";
 import Image from "next/image";
+import SEOHead from "../components/SEOHead";
+
+export const metadata = {
+title: "Vaishali Tourism — Home | Travel Guide & Historical Places",
+description: "Welcome to Vaishali Tourism — your guide to historical places, Buddhist pilgrimage sites, travel tips, and places to visit in Vaishali, Bihar.",
+};
 
 export default function Home() {
   const attractions = [
@@ -28,6 +34,8 @@ export default function Home() {
   ];
 
   return (
+    <>
+    <SEOHead title={metadata.title} description={metadata.description} />
     <div className="min-h-screen w-full mt-20">
       {/* Hero Section */}
       {/*<HeroSection />*/}
@@ -127,5 +135,6 @@ export default function Home() {
       {/* Call to Action (with video bg) */}
       <CallToAction />
     </div>
+    </>
   );
 }
