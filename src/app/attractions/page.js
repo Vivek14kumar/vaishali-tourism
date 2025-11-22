@@ -4,14 +4,14 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { attractions } from "../data/attractions"; // ✅ use this, remove local const
-import SEOHead from "@/components/SHOHead";
+//import SEOHead from "@/components/SHOHead";
 
 import {  Lato, Allerta } from "next/font/google";
 
-export const metadata = {
+/*export const metadata = {
 title: "Vaishali Tourist Places — Top Things to See in Vaishali",
 description: "List and travel guide to the top tourist places in Vaishali: Ashokan Pillar, ancient ruins, Shanti Stupa, and more.",
-};
+};*/
 
 const lato = Lato({ subsets: ["latin"], weight: ["400", "700"] });
 const allerta = Allerta({ subsets: ["latin"], weight: "400" });
@@ -33,7 +33,7 @@ const card = {
 export default function AttractionsPage() {
   return (
     <>
-    <SEOHead title={metadata.title} description={metadata.description} />
+    {/*<SEOHead title={metadata.title} description={metadata.description} />*/}
     <div className="min-h-screen bg-gradient-to-br from-emerald-50 via-white to-teal-50 py-20 px-6">
       {/* Heading */}
       <motion.h1
